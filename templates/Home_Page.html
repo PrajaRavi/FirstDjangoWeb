@@ -1,0 +1,79 @@
+
+{% extends "Base.html" %}
+{% block title %}RaviStore|Home Page{% endblock title %}
+{% block content %}
+<div class="hero" id="hero">
+
+  <div class="left">
+    <div>
+      <h1 id="heading">Welcome to <span id="ravi">RaviStore</span></h1>
+      <p id="para">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Neque quas odit omnis maxime quibusdam saepe cum dolor? Deleniti recusandae in itaque adipisci consectetur eius architecto, soluta quibusdam aperiam officia, reprehenderit optio id culpa. Asperiores molestias, magnam debitis ducimus, qui saepe aspernatur quas fugiat commodi nobis omnis, recusandae deserunt veritatis eaque?</p>
+    </div>
+    <a href="#"><button id="Explore">Explore<span><i class="fa-solid fa-arrow-right"></i></span></button></a>
+  </div>
+  
+</div>
+<div class="help" id="help">
+ <main>
+    <div class="help-intro">
+      <h1>Need Help?</h1>
+      <p>We’re here to assist you with your orders, account, or any other queries.</p>
+    </div>
+
+    <section class="help-categories">
+      <div class="category-card">
+        <h3>Orders & Payments</h3>
+        <p>Learn about order tracking, cancellations, and payment methods.</p>
+      </div>
+      <div class="category-card">
+        <h3>Shipping & Delivery</h3>
+        <p>Find information about delivery timelines and shipping policies.</p>
+      </div>
+      <div class="category-card">
+        <h3>Returns & Refunds</h3>
+        <p>Understand our refund policy and how to return items easily.</p>
+      </div>
+      <div class="category-card">
+        <h3>Account & Security</h3>
+        <p>Manage your account settings and keep your data safe.</p>
+      </div>
+    </section>
+
+    <section class="faq-section">
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="faq">
+        <h4>How can I track my order?</h4>
+        <p>You can track your order status from the “My Orders” section after logging in.</p>
+      </div>
+
+      <div class="faq">
+        <h4>What payment methods do you accept?</h4>
+        <p>We accept all major credit/debit cards, UPI, and net banking.</p>
+      </div>
+
+      <div class="faq">
+        <h4>How do I return a product?</h4>
+        <p>Go to “My Orders”, select the product, and choose “Return” to start the process.</p>
+      </div>
+    </section>
+
+    <section class="contact-section">
+      <h2>Contact Support</h2>
+      <form>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Your name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="you@example.com" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" placeholder="Describe your issue..." required></textarea>
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+
+</div>
+{% endblock content %}

@@ -1,0 +1,27 @@
+{% extends "Base.html" %}
+{% block title %}RaviStore|Product-Admin{% endblock title %}
+{% block content %}
+<div class="container">
+  <div class="left_container" id="leftc">
+<button class="addproduct myshadow">Add Product</button>
+<button class="admin">Admin</button>
+  </div>
+  <div class="right_container">
+    <section class="product-add">
+      <form action="" method="POST">
+        <h1>Add Product</h1>
+        <input type="text" name="name" id="name" required placeholder="Product Name...">
+        <input type="number" name="price" id="price" required placeholder="Product Price..">
+        <input type="number" name="stock" id="stock" required placeholder="Stock...">
+        <input type="file" name="Image" id="image" required >
+        <textarea name="des" style="height:200px;" id="des" placeholder="Enter description..."></textarea>
+        <input type="submit" style="color:white;
+        font-weight:600;" value="Add Product">
+      </form>
+    </section>
+<section class="product-admin" style="display: none;">
+  Hello I am admin
+</section>
+  </div>
+</div>
+{% endblock content %}
